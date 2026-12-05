@@ -1,4 +1,4 @@
-# SalesScope Analytics
+# SaleScope Analytics
 #### Sales Performance , Customer Analysis and Products Insight Using SQL and Power BI
 
 ## Project Overview
